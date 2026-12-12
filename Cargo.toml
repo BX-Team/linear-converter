@@ -29,7 +29,7 @@ flate2 = { version = "1.1", default-features = false, features = ["zlib-rs"] }
 indicatif = "0.18"
 lz4_flex = { version = "0.14", default-features = false, features = ["safe-decode", "std"] }
 rayon = "1.11"
-walkdir = "2.5"
+walkdir = "3.0"
 xxhash-rust = { version = "0.8", features = ["xxh32", "xxh64"] }
 zstd = "0.14"
 
